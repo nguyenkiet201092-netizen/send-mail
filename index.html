@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Approve Song — Planet Music</title>
+
+<style>
+body{
+  background:#0f172a;
+  font-family:Arial;
+}
+
+.box{
+  max-width:520px;
+  margin:40px auto;
+  background:white;
+  padding:25px 35px;
+  border-radius:16px;
+  box-shadow:0 10px 30px rgba(0,0,0,.25);
+}
+
+.logo{
+  text-align:center;
+}
+
+.logo img{
+  width:120px;
+}
+
+button{
+  width:100%;
+  padding:12px;
+  background:#2563eb;
+  color:white;
+  border-radius:10px;
+  border:none;
+  font-weight:600;
+  cursor:pointer;
+}
+
+input{
+  width:100%;
+  padding:10px;
+  border-radius:10px;
+  border:1px solid #d1d5db;
+  margin-bottom:12px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="box">
+
+<div class="logo">
+<img src="https://i.ibb.co/MyD8qwQm/114539-removebg-preview.png">
+</div>
+
+<h2>Phê duyệt bài nhạc</h2>
+
+<form method="POST" action="/approve">
+
+<label>Tên nghệ sĩ</label>
+<input name="artistName" required>
+
+<label>Tên bài hát</label>
+<input name="songName" required>
+
+<button type="submit">Gửi email phê duyệt</button>
+
+</form>
+
+<p style="text-align:center; color:#777; margin-top:10px;">
+©2025 Planet Music Limited Team
+</p>
+
+</div>
+
+</body>
+</html>
